@@ -1,0 +1,4 @@
+Choisissez une action,Donnez la valeur de k pour les traitements necessaires,"Donnez un id, ou le pseudo pour les mentions, ou alors un hashtags (en fonction de ce que vous voulez faire)",output,flag,username,timestamp
+nombre publications par utilisateurs,1,1415292139941109763,,,,2023-12-11 16:09:14.905261
+nombre publications par utilisateurs,1,,,,,2023-12-13 00:56:44.803454
+extraire top k utilisateurs mentionnees,1,,"{""path"":""flagged\\output\\f3838e0b1d562e9e0cbe\\tableau_dataframe_en_image.png"",""url"":null,""size"":null,""orig_name"":null,""mime_type"":null}",,,2023-12-13 01:03:42.427337
